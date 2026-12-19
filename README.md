@@ -16,6 +16,7 @@ Astro, HTML and CSS, Tailwind CSS, Cloudflare Pages and Functions (with D1), Git
 
 | Repo | What it is |
 |---|---|
+| [northsidequests-site](https://github.com/Vince-Charming/northsidequests-site) | Source for northsidequests.com: Astro, Cloudflare Pages Functions and a D1-backed contact form |
 | [CommonWildCincy](https://github.com/Vince-Charming/CommonWildCincy) | The CommonWild site, with a nightly Google Sheet to plant database sync |
 | [Lab_10_TicTacToe](https://github.com/Vince-Charming/Lab_10_TicTacToe) | Two-player console Tic Tac Toe in Java |
 | [Ass_01_Craps](https://github.com/Vince-Charming/Ass_01_Craps) | The dice game Craps in Java |
